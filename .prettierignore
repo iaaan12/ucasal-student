@@ -1,0 +1,9 @@
+.next
+.playwright-cli
+node_modules
+coverage
+package-lock.json
+public/sw.js
+ai-eval-*.json
+AI_E2E_AUDIT_REPORT.md
+.local-evals
