@@ -1,3 +1,5 @@
+![UCASAL Student: el campus pensado para el celular](.github/cover.webp)
+
 # UCASAL Student
 
 [![CI](https://github.com/iaaan12/ucasal-student/actions/workflows/ci.yml/badge.svg)](https://github.com/iaaan12/ucasal-student/actions/workflows/ci.yml)
